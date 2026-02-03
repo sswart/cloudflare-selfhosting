@@ -1,0 +1,23 @@
+lan_services = [
+{
+    name             = "ha"
+    url              = "http://192.168.178.32:8123"
+    subdomain        = "ha"
+    policies_enabled = false
+}
+]
+
+main_doman = {
+    zone_id = "your_zone_id_here"
+    domain  = "example.com"
+}
+
+cloudflare_account_id = "value"
+
+example_tunnel_name = "my-tunnel"
+
+home_ip = "180.120.140.160"
+
+allowed_emails = [ "test@example.nl" ]
+
+existing_service_token_ids = []
